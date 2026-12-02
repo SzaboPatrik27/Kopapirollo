@@ -1,5 +1,9 @@
+let cnyeresSzam = 0
+let pnyeresSzam = 0
 let userPoint = 0
 let computerPoint = 0
+let felhasznalok = []
+let emailek = []
 function jatek(userChoice){
 let valasztasok = ["ko","papir","ollo"]
 let random = Math.floor(Math.random() * 3) 
@@ -37,7 +41,7 @@ document.getElementById("eredmeny").innerHTML = "Eredmény:Te nyertél"
 
 
 else if((userChoice =="papir" && computerChoice =="ollo")
-    || (userChoice =="ollo" && computerChoice =="ko")
+    ||(userChoice =="ollo" && computerChoice =="ko")
     ||(userChoice == "ko" && computerChoice =="papir")
 
 )
@@ -57,13 +61,14 @@ if(userPoint == 10 || computerPoint == 10){
         document.getElementById("ko").onclick = null
         document.getElementById("papir").onclick = null
         document.getElementById("ollo").onclick = null
+        pnyeresSzam++
     }
     else{
         document.getElementById("eredmeny").innerHTML = "Játék vége. A gép nyert. \nMég egy játszma?"
         document.getElementById("ko").onclick = null
         document.getElementById("papir").onclick = null
         document.getElementById("ollo").onclick = null
-        
+        cnyeresSzam++
     }
 
     
@@ -78,5 +83,20 @@ document.getElementById(userPoint).innerHTML = userPoint
 document.getElementById(computerPoint).innerHTML = computerPoint
 }
     
+}
+function regisztracio(){
+    let felhasznalonev = document.getElementById("felhasznalo").value
+    let email = document.getElementById("email").value
+
+if(!felhasznalok.includes(felhasznalonev))
+{
+felhasznalok.push(felhasznalonev)
+}
+else if(!emailek.includes(email)){
+emailek.push(email)
+}
+if(emailek.includes(felhasznalonev)){
+    
+}
 }
 
