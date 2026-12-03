@@ -2,8 +2,8 @@ let cnyeresSzam = 0
 let pnyeresSzam = 0
 let userPoint = 0
 let computerPoint = 0
-let felhasznalok = []
-let emailek = []
+let felhasznalok = ["superadmin"]
+let emailek = ["superadmin@admin.hu"]
 function jatek(userChoice){
 let valasztasok = ["ko","papir","ollo"]
 let random = Math.floor(Math.random() * 3) 
@@ -95,8 +95,6 @@ felhasznalok.push(felhasznalonev)
 else if(!emailek.includes(email)){
 emailek.push(email)
 }
-if(emailek.includes(felhasznalonev)){
-    
-}
+console.log(emailek)
 }
 
