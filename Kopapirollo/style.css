@@ -1,0 +1,22 @@
+.egesz{
+    color:green;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(242, 243, 243);
+    
+}
+img{
+    display: inline;
+    width: 100px;
+    
+}
+#ko,#papir,#ollo{
+    border: solid red 0px;
+}
+.pontok{
+    color: red;
+}
+#ujragomb{
+    align-items: center;
+        
+}
