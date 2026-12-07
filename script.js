@@ -62,13 +62,14 @@ if(userPoint == 10 || computerPoint == 10){
         document.getElementById("papir").onclick = null
         document.getElementById("ollo").onclick = null
         pnyeresSzam++
+        
     }
     else{
         document.getElementById("eredmeny").innerHTML = "Játék vége. A gép nyert. \nMég egy játszma?"
         document.getElementById("ko").onclick = null
         document.getElementById("papir").onclick = null
         document.getElementById("ollo").onclick = null
-        cnyeresSzam++
+document.getElementById("cnyeresSzam")
     }
 
     
@@ -79,22 +80,34 @@ function ujrakezdes(){
 if(ujragomb.onclick){
 userPoint = 0
 computerPoint = 0
-document.getElementById(userPoint).innerHTML = userPoint
-document.getElementById(computerPoint).innerHTML = computerPoint
+document.getElementById("userPoint").innerHTML = userPoint
+document.getElementById("computerPoint").innerHTML = computerPoint
+document.getElementById("eredmeny").innerHTML = "Eredmény:Válassz!"
+document.getElementById("ko").style.borderWidth = "0px"
+document.getElementById("papir").style.borderWidth = "0px"
+document.getElementById("ollo").style.borderWidth = "0px"
 }
     
 }
 function regisztracio(){
     let felhasznalonev = document.getElementById("felhasznalo").value
     let email = document.getElementById("email").value
-
 if(!felhasznalok.includes(felhasznalonev))
 {
 felhasznalok.push(felhasznalonev)
 }
+
 else if(!emailek.includes(email)){
 emailek.push(email)
 }
 console.log(emailek)
+console.log(felhasznalok)
+
+if(document.getElementById("felhasznalo").value = "superadmin"){
+    document.getElementById("felhwarning").innerHTML = "Ez a felhasználónév már foglalt"
+}
+else if(document.getElementById("email").value = "superadmin@admin.hu"){
+    document.getElementById("emailwarning").innerHTML = "Ez az email cím már foglalt"
+}
 }
 
