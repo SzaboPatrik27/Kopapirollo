@@ -3,6 +3,7 @@ let cnyeresSzam = 0
 let pnyeresSzam = 0
 let userPoint = 0
 let computerPoint = 0
+let felhasznaloNev = ""
 let felhasznalok = ["superadmin"]
 let emailek = ["superadmin@admin.hu"]
 
@@ -61,7 +62,7 @@ function jatek(userChoice) {
     }
     if (userPoint == 10 || computerPoint == 10) {
         if (userPoint == 10) {
-            document.getElementById("eredmeny").innerHTML = "Játék vége. Te nyertél. \nMég egy játszma?"
+            document.getElementById("eredmeny").innerHTML = "Játék vége. " + felhasznaloNev +  " nyert. \nMég egy játszma?"
             document.getElementById("ko").onclick = null
             document.getElementById("papir").onclick = null
             document.getElementById("ollo").onclick = null
@@ -136,10 +137,11 @@ function regisztracio() {
 
 }
 function bejelentkezes() {
-    let felhasznalonev = document.getElementById("felhasznalo").value.trim()
+    felhasznaloNev = document.getElementById("felhasznalo").value
     let email = document.getElementById("email").value.trim()
+    
 
-    let index = felhasznalok.indexOf(felhasznalonev)
+    let index = felhasznalok.indexOf(felhasznaloNev)
 
     if (index != -1 && emailek[index] == email) {
         bejelentkezve = true
